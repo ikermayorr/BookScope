@@ -58,42 +58,6 @@ El repositorio incluye `data/libros.csv` con los 100 registros recopilados para 
 
 Books to Scrape es un sitio de demostración para practicar scraping. Aun así, el programa comprueba `robots.txt`, se identifica, aplica pausas y limita la cantidad solicitada. Antes de adaptar el scraper a otra web, revisa sus términos de uso y sus reglas de acceso automatizado. No recopiles datos personales ni contenido protegido sin autorización.
 
-## Preguntas para defender la práctica
-
-**¿Qué hace BeautifulSoup?**  
-Analiza el HTML descargado y permite localizar elementos mediante selectores CSS.
-
-**¿Para qué sirve Requests?**  
-Realiza peticiones HTTP para obtener el contenido HTML de las páginas.
-
-**¿Por qué se utiliza Pandas?**  
-Para estructurar los registros en un DataFrame, limpiar y convertir datos y exportarlos a CSV.
-
-**¿Qué es un User-Agent?**  
-Es una cabecera HTTP que identifica al cliente que realiza la petición.
-
-**¿Qué es robots.txt?**  
-Es un archivo que comunica qué partes de un sitio permite o desaconseja rastrear a los robots automatizados.
-
-**¿Por qué se usa time.sleep()?**  
-Para espaciar las peticiones y evitar cargar innecesariamente el servidor.
-
-**¿Qué diferencia hay entre scraping y una API?**  
-El scraping extrae información del contenido de una web; una API ofrece una interfaz estructurada para consultar datos.
-
-**¿Qué hace Streamlit?**  
-Convierte un script de Python en una aplicación web interactiva.
-
-**¿Qué representa el gráfico de dispersión?**  
-Muestra cómo se distribuyen los precios frente a las valoraciones. Permite observar patrones, pero no demuestra que el precio cause una valoración mayor o menor.
-
-**¿Por qué se convierte el precio a float?**  
-Para poder calcular medias, máximos, mínimos y filtrar por rangos numéricos.
-
-## Actualizar el proyecto en GitHub
-
-El repositorio está en [github.com/ikermayorr/BookScope](https://github.com/ikermayorr/BookScope). Después de clonar el proyecto y hacer cambios, puedes publicarlos así:
-
 ```bash
 git add README.md
 git commit -m "Update BookScope documentation"
