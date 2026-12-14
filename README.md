@@ -54,13 +54,3 @@ Proyecto_Scraping_Streamlit/
 
 El repositorio incluye `data/libros.csv` con los 100 registros recopilados para que el dashboard pueda abrirse directamente. Ejecutar el scraper vuelve a generar ese archivo.
 
-## Ética y limitaciones
-
-Books to Scrape es un sitio de demostración para practicar scraping. Aun así, el programa comprueba `robots.txt`, se identifica, aplica pausas y limita la cantidad solicitada. Antes de adaptar el scraper a otra web, revisa sus términos de uso y sus reglas de acceso automatizado. No recopiles datos personales ni contenido protegido sin autorización.
-
-```bash
-git add README.md
-git commit -m "Update BookScope documentation"
-git push origin main
-```
-
